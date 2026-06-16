@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "16997317210",
+    "project_id": "massage-me-581be",
+    "storage_bucket": "massage-me-581be.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16997317210:android:b6c984a71f6524dd02f663",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "16997317210-49bflksgu0tad3sfli6710pn29eq3guk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbcW9x8GXszkGOHPf1bzl1TdetguPUmS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "16997317210-49bflksgu0tad3sfli6710pn29eq3guk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
